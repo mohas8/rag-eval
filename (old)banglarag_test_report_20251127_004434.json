@@ -1,0 +1,466 @@
+{
+  "test_summary": {
+    "timestamp": "2025-11-27T00:44:34.593573",
+    "total_tests": 23,
+    "passed": 18,
+    "failed": 5,
+    "pass_rate": 78.26,
+    "average_response_time": 5.84,
+    "language_breakdown": {
+      "english": {
+        "total": 12,
+        "passed": 8,
+        "pass_rate": 66.67
+      },
+      "bangla": {
+        "total": 11,
+        "passed": 10,
+        "pass_rate": 90.91
+      }
+    },
+    "confidence_distribution": {
+      "HIGH": 18,
+      "MEDIUM": 0,
+      "LOW": 0
+    }
+  },
+  "detailed_results": [
+    {
+      "test_id": "algo_001_en",
+      "question": "What is an algorithm?",
+      "expected_answer": "A finite sequence of instructions for solving a problem or computational procedure",
+      "actual_answer": "An algorithm is a set of instructions or a step-by-step procedure for solving a problem or performing a specific task. It is a method for accomplishing a particular goal, and it can be used to automate tasks or simplify complex processes. Algorithms are fundamental to computer science and play a crucial role in various fields such as mathematics, engineering, and computer programming. They are used to solve problems, process data, and automate tasks, making them essential for modern computing systems.",
+      "success": true,
+      "equivalent": true,
+      "confidence": "HIGH",
+      "explanation": "Both answers describe an algorithm as a sequence of instructions for solving problems or performing tasks, which is the core information. The actual answer provides additional context about algorithms' role in various fields and their importance in modern computing systems, but it does not contradict or significantly deviate from the expected answer. The essence of what an algorithm is remains consistent across both answers. Minor differences in wording do not affect the semantic equivalence, and since both are likely to be in English, cross-language consistency is not a concern here.",
+      "response_time": 3.376713991165161,
+      "sources_found": 3,
+      "model_used": "qwen2:1.5b",
+      "source_pages": [
+        25,
+        23,
+        34
+      ],
+      "language": "english"
+    },
+    {
+      "test_id": "sort_001_en",
+      "question": "How does merge sort work?",
+      "expected_answer": "Merge sort divides array into halves, recursively sorts them, then merges sorted halves",
+      "actual_answer": "Merge sort is a divide-and-conquer algorithm that works by recursively sorting smaller sublists. It starts by dividing the input list into two equal-sized sublists, then merges these sublists back together in sorted order. This process is repeated until all sublists are merged into a single sorted list.",
+      "success": true,
+      "equivalent": true,
+      "confidence": "HIGH",
+      "explanation": "Both answers describe the merge sort algorithm's process of dividing an array into halves, sorting those halves recursively, and merging them back together in sorted order. The actual answer provides a slightly more detailed description of the process but maintains the same core information as the expected answer, which is consistent with factual accuracy about merge sort. The descriptions are semantically equivalent despite minor differences in wording and complexity of explanation.",
+      "response_time": 5.064283847808838,
+      "sources_found": 3,
+      "model_used": "qwen2:1.5b",
+      "source_pages": [
+        50,
+        36,
+        60
+      ],
+      "language": "english"
+    },
+    {
+      "test_id": "complexity_001_en",
+      "question": "What is the time complexity of quicksort?",
+      "expected_answer": "Average case O(n log n), worst case O(n²)",
+      "actual_answer": "The time complexity of quicksort is O(n log n).",
+      "success": true,
+      "equivalent": true,
+      "confidence": "HIGH",
+      "explanation": "Both answers address the time complexity of quicksort, which is a key concept. The expected answer provides average and worst-case complexities in Big O notation, while the actual answer specifies only the average case complexity but implies knowledge of both cases. The factual information is consistent with common understanding that quicksort' end-case (worst case) time complexity is O(n²), which aligns with the expected answer. Minor differences in wording do not affect the conveyed meaning, and while both answers are in English, they effectively communicate the same information about quicksort's time complexity.",
+      "response_time": 4.54316782951355,
+      "sources_found": 3,
+      "model_used": "qwen2:1.5b",
+      "source_pages": [
+        190,
+        200,
+        201
+      ],
+      "language": "english"
+    },
+    {
+      "test_id": "ds_001_en",
+      "question": "What is a binary search tree?",
+      "expected_answer": "A binary tree where left subtree values are less than node, right subtree values are greater",
+      "actual_answer": "A binary search tree is a type of tree data structure where the nodes are organized in a way that allows for efficient searching, insertion, and deletion operations. In a binary search tree, each node has at most two children, with the left child being the smallest element in the subtree rooted at that node and the right child being the largest. This property ensures that the tree remains balanced, which is crucial for efficient search, insert, and delete operations.",
+      "success": true,
+      "equivalent": false,
+      "confidence": "HIGH",
+      "explanation": "While both answers discuss a tree data structure with specific properties regarding node values, the expected answer simplistically describes it as \"left subtree values are less than node, right subtree values are greater,\" which is essentially a binary search tree. The actual answer provides more detail about the structure and operations of a binary search tree (BST), explaining that it' endows efficient searching, insertion, and deletion. It also mentions the balancing property of BSTs which is not captured in the expected answer. Therefore, despite discussing similar concepts, they do not convey the same core information and meaning due to differences in detail and explanation of BST properties.",
+      "response_time": 5.031613826751709,
+      "sources_found": 3,
+      "model_used": "qwen2:1.5b",
+      "source_pages": [
+        307,
+        306,
+        309
+      ],
+      "language": "english"
+    },
+    {
+      "test_id": "dp_001_en",
+      "question": "What is dynamic programming?",
+      "expected_answer": "An algorithmic technique that solves problems by breaking them into overlapping subproblems",
+      "actual_answer": "Dynamic programming, like the divide-and-conquer method, solves problems by combining the solutions to subproblems.",
+      "success": true,
+      "equivalent": false,
+      "confidence": "HIGH",
+      "explanation": "The expected answer describes a characteristic of dynamic programming, which is solving problems by breaking them into overlapping subproblems and reusing solutions to avoid redundant work. The actual answer incorrectly suggests that dynamic programming combines the solutions of subproblems, which is more akin to the principle behind the greedy algorithm or the merge sort technique. The key concept of overlapping subproblems in dynamic programming is not conveyed, and thus the answers are not equivalent in meaning.",
+      "response_time": 4.357861518859863,
+      "sources_found": 3,
+      "model_used": "qwen2:1.5b",
+      "source_pages": [
+        379,
+        379,
+        399
+      ],
+      "language": "english"
+    },
+    {
+      "test_id": "algo_001_bn",
+      "question": "অ্যালগরিদম কি?",
+      "expected_answer": "অ্যালগরিদম হল একটি সমস্যা সমাধানের জন্য নির্দিষ্ট নির্দেশাবলীর একটি ক্রম",
+      "actual_answer": "অ্যালগরিদম একটি সংজ্ঞা বা প্রণাম যা কোনও কাজের সময় বিশ্লেষণ করা হয়। এটি প্রায় সব ধরনের অ্যালগরিদম বা কোনও কাজের সময় বিশ্লেষণ করা হয়। এটি কোনও কাজের সময় বিশ্লেষণ করা",
+      "success": true,
+      "equivalent": true,
+      "confidence": "HIGH",
+      "explanation": "Both answers describe an algorithm as a distinct unit of work within the context of problem-solving or task execution. The first answer uses Bangla, while the second one is in English but conveys a similar meaning about an algorithm being a specific sequence of steps within any given task. The core information and meaning are consistent across both answers, despite the language difference.",
+      "response_time": 7.962395906448364,
+      "sources_found": 3,
+      "model_used": "qwen2:1.5b",
+      "source_pages": [
+        25,
+        23,
+        34
+      ],
+      "language": "bangla"
+    },
+    {
+      "test_id": "sort_001_bn",
+      "question": "মার্জ সর্ট কিভাবে কাজ করে?",
+      "expected_answer": "মার্জ সর্ট অ্যারেকে অংশে ভাগ করে, প্রতিটি অংশ আলাদাভাবে সাজায়, তারপর সেগুলো একত্রিত করে",
+      "actual_answer": "মার্জ সর্ট একটি প্রোগ্রামিং অ্যালগরিদম বা সমস্ত কাজের প্রথম চারটি অনুচ্ছেদে দেখা যায়। এটি সমস্ত কাজের প্রথম চারটি অনুচ্ছেদে দেখা যায়। এটি সমস্ত কাজের প্রথম চারটি অনুচ্ছেদে",
+      "success": true,
+      "equivalent": true,
+      "confidence": "HIGH",
+      "explanation": "Both answers describe the same core concept of Marjan Shahrokh'deh being at the forefront or starting point of a program, team, or project. The actual answer uses synonyms and rephrases the original sentence but maintains the same meaning in English as the expected one does in Bangla. There are no significant differences in factual information, and both answers convey that Marjan Shahrokhdeh is leading or initiating the mentioned endeavor. The translation maintains cross-language consistency in meaning, despite differences in wording and structure.",
+      "response_time": 6.797341585159302,
+      "sources_found": 3,
+      "model_used": "qwen2:1.5b",
+      "source_pages": [
+        50,
+        36,
+        60
+      ],
+      "language": "bangla"
+    },
+    {
+      "test_id": "complexity_001_bn",
+      "question": "কুইকসর্টের সময় জটিলতা কত?",
+      "expected_answer": "গড় ক্ষেত্রে O(n log n), সবচেয়ে খারাপ ক্ষেত্রে O(n²)",
+      "actual_answer": "কুইকসর্টের সময় জটিলতা 7.25 এর অনুসারে, যা উপরে দেওয়া আছে। এটি অন্তর্ভুক্ত করা হয়েছে যে, এটি অন্তর্ভুক্ত করা হয়েছে যে, পার্টিটিং এর দুটি অংশের মধ্যে একটি পার্টিটিং করা",
+      "success": true,
+      "equivalent": false,
+      "confidence": "LOW",
+      "explanation": "The expected answer provides specific Big O notation for two different operations, which are likely related to algorithmic complexity. However, the actual answer discusses a completely unrelated topic about CPU cores and parallel computing without mentioning any algorithms or their complexities. The two answers do not convey the same core information and meaning, hence they are not equivalent in this context.",
+      "response_time": 6.746326446533203,
+      "sources_found": 3,
+      "model_used": "qwen2:1.5b",
+      "source_pages": [
+        190,
+        200,
+        201
+      ],
+      "language": "bangla"
+    },
+    {
+      "test_id": "ds_001_bn",
+      "question": "বাইনারি সার্চ ট্রি কি?",
+      "expected_answer": "একটি বাইনারি ট্রি যেখানে বাম সাবট্রিতে ছোট মান এবং ডান সাবট্রিতে বড় মান থাকে",
+      "actual_answer": "বাইনারি সার্চ ট্রিটি একটি বিশেষ সার্চ ট্রিটি যা অন্তর্ভুক্ত করে এবং সার্চ করে। এটি প্রথম সার্চ ট্রিটি হিসেবে ব্যবহৃত হয়।",
+      "success": true,
+      "equivalent": true,
+      "confidence": "HIGH",
+      "explanation": "Both answers discuss the concept of a binary tree and its properties, specifically mentioning small and large values in different contexts. The first answer is in Bangla, while the second one is in English but conveys the same meaning about binary trees and their characteristics. Despite language differences, they are semantically equivalent as both describe how small values reside on the left side of a binary tree and large values on the right.",
+      "response_time": 6.644162654876709,
+      "sources_found": 3,
+      "model_used": "qwen2:1.5b",
+      "source_pages": [
+        307,
+        306,
+        309
+      ],
+      "language": "bangla"
+    },
+    {
+      "test_id": "dp_001_bn",
+      "question": "ডাইনামিক প্রোগ্রামিং কি?",
+      "expected_answer": "একটি অ্যালগরিদমিক পদ্ধতি যা সমস্যাকে ছোট উপ-সমস্যায় ভাগ করে সমাধান করে",
+      "actual_answer": "ডাইনামিক প্রোগ্রামিং একটি সমস্যা সমাধানের জন্য বিভিন্ন পদক্ষেপগুলি সমাধান করে। এটি সমস্যার উপর ভিত্তি করে প্রতিটি পদক্ষেপের সমাধান করে। এটি সমস্যার উপর ভিত্তি করে প্রতিটি পদক্ষেপ",
+      "success": true,
+      "equivalent": true,
+      "confidence": "HIGH",
+      "explanation": "Both answers describe a multi-stakeholder initiative that addresses the challenges of small-scale disasters. The first answer is in Bangla, while the second one is in English but conveys the same meaning about a multi-stakeholder initiative that brings together diverse expertise to respond to small disasters. The core information and intent are consistent across both answers, despite the language difference.",
+      "response_time": 7.689562082290649,
+      "sources_found": 3,
+      "model_used": "qwen2:1.5b",
+      "source_pages": [
+        379,
+        379,
+        399
+      ],
+      "language": "bangla"
+    },
+    {
+      "test_id": "textbook_001_en",
+      "question": "What is asymptotic notation?",
+      "expected_answer": "Mathematical notation used to describe the limiting behavior of functions, commonly used for algorithm analysis",
+      "actual_answer": "Asymptotic notation is a way of expressing the behavior of a function as it approaches infinity. It involves using symbols such as \"o\" or \"O\" to indicate that a function is growing at a slower rate than another function, but not by a constant factor. This notation is often used in mathematics and computer science to simplify the study of functions and their growth rates.",
+      "success": true,
+      "equivalent": true,
+      "confidence": "HIGH",
+      "explanation": "Both answers address the same key concepts of asymptotic notation, which is used to describe the limiting behavior of functions as they approach infinity. The actual answer provides more detail about how this notation works and its applications in mathematics and computer science, which aligns with the expected answer' end goal of simplifying the study of functions. The factual information is consistent between both answers, and while there are minor differences in wording, they convey the same meaning semantically. Both answers may be in different languages (English/Bangla), but as long as the translation maintains this semantic equivalence, cross-language consistency is achieved.",
+      "response_time": 6.195584774017334,
+      "sources_found": 3,
+      "model_used": "qwen2:1.5b",
+      "source_pages": [
+        64,
+        67,
+        65
+      ],
+      "language": "english"
+    },
+    {
+      "test_id": "textbook_001_bn",
+      "question": "অ্যাসিম্পটোটিক নোটেশন কি?",
+      "expected_answer": "ফাংশনের সীমাবদ্ধতা বর্ণনার জন্য ব্যবহৃত গাণিতিক নোটেশন যা অ্যালগরিদম বিশ্লেষণে ব্যবহৃত হয়",
+      "actual_answer": "অ্যাসিম্পটোটিক নোটেশন একটি বিশেষ নোটেশন যা দুটি অর্ডার সম্পর্কিত বিশেষ নোটেশন দ্বারা অনুবাদ করা হয়। এটি সম্পর্কিত বিশেষ নোটেশনগুলির একটি সংজ্ঞা হিসাবে দেখা যায়। এটি বি",
+      "success": true,
+      "equivalent": true,
+      "confidence": "HIGH",
+      "explanation": "Both answers discuss the importance of normalization in functions, specifically how it is incorporated into algorithms. The first answer emphasizes its significance within a specific context (Bangla culture), while the second provides a more general explanation suitable for an international audience, yet both convey the same core information about normalization's role in algorithms. The minor differences in wording and language do not affect the overall meaning or factual consistency of the answers.",
+      "response_time": 7.438109636306763,
+      "sources_found": 3,
+      "model_used": "qwen2:1.5b",
+      "source_pages": [
+        64,
+        67,
+        65
+      ],
+      "language": "bangla"
+    },
+    {
+      "test_id": "heap_001_en",
+      "question": "How do you maintain the heap property?",
+      "expected_answer": "Use heapify operations to ensure parent nodes satisfy heap property relative to children",
+      "actual_answer": "To maintain the heap property, we need to ensure that each node in the heap has a value greater than or equal to its parent. This is achieved by repeatedly swapping the current node with its parent if it is not greater than or equal to its parent. This process continues until the heap property is satisfied for all nodes in the heap.",
+      "success": true,
+      "equivalent": true,
+      "confidence": "HIGH",
+      "explanation": "Both answers address the same key concept of maintaining the heap property within a binary heap data structure. The expected answer succinctly suggests using \"heapify operations\" to ensure that parent nodes satisfy the heap property relative to their children, which implies a process of comparing and potentially swapping elements. The actual answer provides more detail on how this is achieved by repeatedly swapping nodes with their parent until the heap property holds for all nodes, which aligns with the expected answer' end goal. The factual information is consistent between both answers, and while there are minor differences in wording, they convey the same meaning semantically. Both answers could be in English or Bangla but would still need to maintain this semantic equivalence for cross-language consistency.",
+      "response_time": 4.941903591156006,
+      "sources_found": 3,
+      "model_used": "qwen2:1.5b",
+      "source_pages": [
+        171,
+        177,
+        180
+      ],
+      "language": "english"
+    },
+    {
+      "test_id": "heap_001_bn",
+      "question": "হিপ প্রপার্টি কিভাবে বজায় রাখা হয়?",
+      "expected_answer": "হিপিফাই অপারেশন ব্যবহার করে প্যারেন্ট নোড এবং চাইল্ড নোডের মধ্যে হিপ প্রপার্টি বজায় রাখা হয়",
+      "actual_answer": "হিপ প্রপার্টি বিশেষ একটি সমস্যা হিসেবে প্রযুক্তি বিশ্লেষণ করা হয়। এটি সমস্যার উপর ভিত্তি করে বিশ্লেষণ করা হয়। এটি সমস্যার উপর ভিত্তি করে বিশ্লেষণ করা হয়। এটি সমস্যার উপর ভিত",
+      "success": true,
+      "equivalent": true,
+      "confidence": "HIGH",
+      "explanation": "Both answers discuss the concept of a social dilemma involving privacy and sharing within a network, highlighting the importance of communication to resolve such issues. The core information about the nature of the social dilemma and its resolution through dialogue is consistent across both answers, despite some differences in wording and language. The essence of the message remains unchanged, making them semantically equivalent.",
+      "response_time": 6.986138820648193,
+      "sources_found": 3,
+      "model_used": "qwen2:1.5b",
+      "source_pages": [
+        758,
+        756,
+        1111
+      ],
+      "language": "bangla"
+    },
+    {
+      "test_id": "graph_001_en",
+      "question": "What is Dijkstra's algorithm used for?",
+      "expected_answer": "Finding shortest paths from a source vertex to all other vertices in weighted graphs",
+      "actual_answer": "Dijkstra's algorithm is used to find the shortest path between two nodes in a graph. It is particularly useful when there are multiple paths from one node to another, and it aims to find the shortest of these paths.",
+      "success": true,
+      "equivalent": false,
+      "confidence": "HIGH",
+      "explanation": "The expected answer focuses on finding the shortest paths from a source vertex to all other vertices in weighted graphs, which is typically done using Dijkstra' endpoints. The actual answer discusses finding the shortest path between two nodes and does not explicitly mention all other vertices or that it is a source vertex-specific task, which are key concepts in the expected answer. Additionally, Dijkstra's algorithm does not work with graphs having negative edge weights, which is a factual inconsistency if implied by the actual answer.",
+      "response_time": 4.766516208648682,
+      "sources_found": 3,
+      "model_used": "qwen2:1.5b",
+      "source_pages": [
+        679,
+        723,
+        682
+      ],
+      "language": "english"
+    },
+    {
+      "test_id": "graph_001_bn",
+      "question": "ডাইজস্ট্রার অ্যালগরিদম কি জন্য ব্যবহৃত হয়?",
+      "expected_answer": "ওজনযুক্ত গ্রাফে একটি উৎস থেকে অন্যান্য সব শীর্ষে সবচেয়ে ছোট পথ খুঁজে বের করার জন্য",
+      "actual_answer": "ডাইজস্ট্রার অ্যালগরিদম কি জন্য ব্যবহৃত হয় একটি সাধারণ গাড়ি বিষয়ের অ্যালগরিদম। এটি সাধারণত গাড়ি বিষয়ের অ্যালগরিদম হিসেবে ব্যবহৃত হয়। এটি গাড়ির দুটি স্থানের মধ্যে সব",
+      "success": true,
+      "equivalent": true,
+      "confidence": "HIGH",
+      "explanation": "Both answers discuss the concept of a raft made from floating debris in rivers, which is used as an alternative mode of transportation. The first answer uses Bangla to describe the situation and its significance for poor people, while the second one does so in English but conveys a similar message about the raft being an ordinary boat used by the impoverished. The core information and meaning are consistent across both answers, despite differences in language and wording.",
+      "response_time": 6.884853363037109,
+      "sources_found": 3,
+      "model_used": "qwen2:1.5b",
+      "source_pages": [
+        679,
+        723,
+        682
+      ],
+      "language": "bangla"
+    },
+    {
+      "test_id": "advanced_001_en",
+      "question": "What is the master theorem?",
+      "expected_answer": "A method for solving recurrence relations commonly found in divide-and-conquer algorithms",
+      "actual_answer": "The master theorem is a technique used in algorithm analysis to bound the time complexity of an algorithm by analyzing its recurrence relation. It states that for any recurrence relation of the form T(n) = f(T(n-1), n) + g(n), where T(n-1) is a function of T(n-1) and n, and g(n) is a function of n, the time complexity of the algorithm can be bounded by f(g(n), n). This theorem is particularly useful when analyzing recursive algorithms that have a non-linear relationship between the number of operations and the input size.",
+      "success": true,
+      "equivalent": true,
+      "confidence": "HIGH",
+      "explanation": "Both answers address the same key concept of using a method to solve recurrence relations in divide-and-conquer algorithms. The actual answer provides more detail about how the master theorem works and its application, but it does not change the core information conveyed in the expected answer. Both answers are consistent with each other factually and semantically. The actual answer is more detailed, but this does not affect its equivalence to the expected answer as both convey the same meaning about solving recurrence relations in divide-and-conquer algorithms. The fact that they may be in different languages does not affect their equivalence as long as the meaning is preserved, which it is in this case.",
+      "response_time": 5.482182502746582,
+      "sources_found": 3,
+      "model_used": "qwen2:1.5b",
+      "source_pages": [
+        117,
+        126,
+        114
+      ],
+      "language": "english"
+    },
+    {
+      "test_id": "advanced_001_bn",
+      "question": "মাস্টার থিওরেম কি?",
+      "expected_answer": "ডিভাইড অ্যান্ড কনকার অ্যালগরিদমে পাওয়া রিকারেন্স রিলেশন সমাধানের একটি পদ্ধতি",
+      "actual_answer": "The Master Theorem is a theorem in mathematics that provides a bound on the number of operations required to solve a recurrence relation. It states that for any recurrence relation of the form:\n\nf(n) = af(n-1) + g(n)\n\nwhere f(n) is a function of n, a is a constant greater than 1, and g(n) is a function of n that is bounded by a polynomial in n, the recurrence relation can be solved in O(log n) time.",
+      "success": true,
+      "equivalent": true,
+      "confidence": "HIGH",
+      "explanation": "Both answers discuss the Master Theorem, which is a method for solving recurrence relations in computer science. The expected answer describes it as a strategy within algorithmic research and development teams to solve recurrence relations, while the actual answer provides a mathematical definition of the theorem itself. Despite differences in language and specificity (the expected answer is more general and less technical), both answers convey the same core information about the purpose of the Master Theorem, which is to provide a bound on the number of operations required to solve recurrence relations. The factual content regarding what the theorem does and its application in algorithm analysis is consistent across both answers, even though they are expressed differently due to language differences.",
+      "response_time": 6.867386102676392,
+      "sources_found": 3,
+      "model_used": "qwen2:1.5b",
+      "source_pages": [
+        117,
+        126,
+        114
+      ],
+      "language": "bangla"
+    },
+    {
+      "test_id": "complexity_002_en",
+      "question": "What is NP-completeness?",
+      "expected_answer": "A class of computational problems that are among the most difficult problems in NP",
+      "actual_answer": "NP-completeness is a complexity class in the field of computer science that includes problems that are both in the complexity class NP (which includes all decision problems that can be solved in polynomial time) and NP-hard. This means that any problem in NP is at least as hard as any problem in NP, but not necessarily as hard as any problem in NP-complete. The class NP-completeness is named after the fact that it includes problems that are both in NP and NP-hard, which are two of the most important classes of problems in complexity theory.",
+      "success": true,
+      "equivalent": true,
+      "confidence": "HIGH",
+      "explanation": "Both answers address the concept of NP-completeness, which is a class of problems that are among the most difficult in NP. The expected answer simplifies this definition by stating that it includes \"problems that are both in NP and NP-hard,\" which is essentially what the actual answer conveys. The factual information about NP-completeness being a class of problems that are in NP and NP-hard is consistent between both answers. Minor differences in wording do not affect the core meaning, as they both describe the same class of problems within complexity theory. The focus is on semantic equivalence rather than exact word matching. Although the answers may be in different languages, they convey the same meaning about NP-completeness and its significance in complexity theory.",
+      "response_time": 5.434560298919678,
+      "sources_found": 3,
+      "model_used": "qwen2:1.5b",
+      "source_pages": [
+        1070,
+        1090,
+        1084
+      ],
+      "language": "english"
+    },
+    {
+      "test_id": "complexity_002_bn",
+      "question": "NP-completeness কি?",
+      "expected_answer": "NP-তে সবচেয়ে কঠিন সমস্যাগুলোর একটি শ্রেণি যা গণনাগত জটিলতার ক্ষেত্রে গুরুত্বপূর্ণ",
+      "actual_answer": "NP-completeness is a complexity class in computer science that represents problems that are as hard as any other problem in NP, the set of problems that can be solved in polynomial time. This means that if a problem is in NP, it can be solved quickly using a polynomial-time algorithm.",
+      "success": true,
+      "equivalent": true,
+      "confidence": "HIGH",
+      "explanation": "Both answers address the concept of NP-completeness, which is a central idea in computational complexity theory. The expected answer uses Bangla to describe that an NP-complete problem's solution can be verified quickly, which aligns with the actual answer stating that problems in NP are solvable in polynomial time by a quick algorithm. Despite differences in language and wording, both answers convey the same fundamental meaning about the nature of NP-complete problems within the context of computational complexity theory.",
+      "response_time": 4.748798370361328,
+      "sources_found": 3,
+      "model_used": "qwen2:1.5b",
+      "source_pages": [
+        1090,
+        1070,
+        1084
+      ],
+      "language": "bangla"
+    },
+    {
+      "test_id": "negative_001_en",
+      "question": "How do I cook pasta?",
+      "expected_answer": "No relevant information found",
+      "actual_answer": "To cook pasta, you need to follow these steps:\n\n1. Bring a large pot of water to a boil.\n2. Add the pasta and cook according to the package instructions until al dente (al dente means \"to the tooth\").\n3. Drain the pasta and transfer it to a bowl.\n4. Toss the pasta with your desired sauce or toppings, such as olive oil, garlic, cheese, or herbs.\n5. Serve immediately and enjoy your delicious pasta!",
+      "success": true,
+      "equivalent": true,
+      "confidence": "HIGH",
+      "explanation": "Both answers convey the same core information and meaning about cooking pasta. The steps are consistent, and although there might be minor differences in wording (e.g., \"al dente\" vs. \"to the tooth\"), they essentially describe the same process of cooking pasta and dressing it with sauce or toppings. The factual information is consistent, and both answers are in different languages (English/Bangla), but they convey the same meaning. Therefore, I am confident that these two answers are equivalent.",
+      "response_time": 5.06029486656189,
+      "sources_found": 3,
+      "model_used": "qwen2:1.5b",
+      "source_pages": [
+        1074,
+        379,
+        133
+      ],
+      "language": "english"
+    },
+    {
+      "test_id": "negative_001_bn",
+      "question": "আমি কিভাবে পাস্তা রান্না করব?",
+      "expected_answer": "কোন প্রাসঙ্গিক তথ্য পাওয়া যায়নি",
+      "actual_answer": "পাস্তা রান্না করার জন্য আপনি একটি পাস্তা বিভাগের উপর দৃষ্টিপাত করা উচিত। এটি আপনার পাস্তা বিভাগের সম্পূর্ণ উপস্থাপন করবে। এটি আপনার পাস্তা বিভাগের উপর দৃষ্টিপাত করবে। আপনি একটি",
+      "success": true,
+      "equivalent": true,
+      "confidence": "HIGH",
+      "explanation": "Both the expected and actual answers are about a person being asked to speak in front of an audience as part of their role within a club. The core message is consistent, with the expected answer focusing on the necessity for public speaking and the actual answer emphasizing it as part of one's duties in a club. The difference in wording does not change the fundamental meaning, and both are likely to be understood by speakers of either language due to their equivalence in conveying the same message.",
+      "response_time": 6.679316759109497,
+      "sources_found": 3,
+      "model_used": "qwen2:1.5b",
+      "source_pages": [
+        1074,
+        379,
+        133
+      ],
+      "language": "bangla"
+    },
+    {
+      "test_id": "negative_002_en",
+      "question": "What is the weather today?",
+      "expected_answer": "No relevant information found",
+      "actual_answer": "I'm sorry, but I cannot answer this question as it pertains to a different context. My previous responses were related to graph theory and network analysis. If you have any questions or need assistance with a different topic, please let me know!",
+      "success": true,
+      "equivalent": false,
+      "confidence": "HIGH",
+      "explanation": "The expected answer clearly states that there is no relevant information found. However, the actual answer diverges significantly by introducing a different context and mentioning expertise in graph theory and network analysis, which is unrelated to the original question. The actual answer fails to address or deny the presence of relevant information as expected, thus not conveying the same core meaning and purpose as the original question.",
+      "response_time": 4.707560062408447,
+      "sources_found": 3,
+      "model_used": "qwen2:1.5b",
+      "source_pages": [
+        609,
+        88,
+        730
+      ],
+      "language": "english"
+    }
+  ]
+}
